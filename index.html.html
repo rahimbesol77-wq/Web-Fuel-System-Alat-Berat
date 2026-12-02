@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Belajar Fuel System Engine Alat Berat — Fase F</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+      padding-bottom: 88px;
+    }
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    /* Custom scrollbar for horizontal tabs */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes flowDash {
+      to {
+        stroke-dashoffset: -24;
+      }
+    }
+    .animate-flow-low {
+      stroke-dasharray: 8 4;
+      animation: flowDash 0.9s linear infinite;
+    }
+    .animate-flow-high {
+      stroke-dasharray: 6 3;
+      animation: flowDash 0.45s linear infinite;
+    }
+    .animate-flow-return {
+      stroke-dasharray: 6 6;
+      animation: flowDash 1.4s linear infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-40 bg-slate-900 text-white shadow-md border-b border-slate-800">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center gap-3">
+      <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center shrink-0 shadow-inner">
+        <!-- Fuel / Diesel Injector Icon SVG -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 22h12"/>
+          <path d="M4 9h10"/>
+          <path d="M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18"/>
+          <path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5"/>
+        </svg>
+      </div>
+      <div class="min-w-0">
+        <div class="inline-block px-2 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-300 text-[10px] font-bold tracking-wider uppercase">
+          TAB FASE F • ENGINE & UNIT ALAT BERAT
+        </div>
+        <h1 class="text-base sm:text-lg font-extrabold tracking-tight truncate mt-0.5">
+          Web Belajar Fuel System Engine Alat Berat
+        </h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-3xl mx-auto px-4 pt-4 space-y-5">
+
+    <!-- ==================== TAB 1: BERANDA & SIMULATOR ==================== -->
+    <section id="tab-beranda" class="tab-section space-y-5">
+      <!-- Hero Banner -->
+      <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white rounded-2xl p-5 shadow-lg border border-slate-700">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-md bg-amber-500 text-slate-950 text-xs font-extrabold">SISTEM INJEKSI MODERN</span>
+          <span class="px-2.5 py-0.5 rounded-md bg-slate-700 text-slate-200 text-xs font-medium">CRI • EUI • HEUI</span>
+        </div>
+        <h2 class="text-xl sm:text-2xl font-extrabold leading-snug">
+          Sistem Bahan Bakar Diesel Engine Alat Berat
+        </h2>
+        <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+          Pelajari alur tekanan rendah dan tekanan tinggi pada sistem injeksi modern alat berat, lakukan simulasi gangguan lapangan, kerjakan studi kasus diagnosis, dan uji pemahaman secara mandiri.
+        </p>
+
+        <!-- 4 Alur Belajar Singkat -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-4 pt-4 border-t border-slate-700/80">
+          <div class="bg-slate-800/80 rounded-xl p-2.5 border border-slate-700">
+            <span class="text-amber-400 font-mono-code text-xs font-bold">01. SIMULASI</span>
+            <p class="text-xs text-slate-200 mt-0.5 font-medium">Amati aliran tekanan rendah & tinggi</p>
+          </div>
+          <div class="bg-slate-800/80 rounded-xl p-2.5 border border-slate-700">
+            <span class="text-amber-400 font-mono-code text-xs font-bold">02. MATERI</span>
+            <p class="text-xs text-slate-200 mt-0.5 font-medium">5 modul sistem injeksi modern</p>
+          </div>
+          <div class="bg-slate-800/80 rounded-xl p-2.5 border border-slate-700">
+            <span class="text-amber-400 font-mono-code text-xs font-bold">03. LKPD</span>
+            <p class="text-xs text-slate-200 mt-0.5 font-medium">3 kasus diagnosis lapangan</p>
+          </div>
+          <div class="bg-slate-800/80 rounded-xl p-2.5 border border-slate-700">
+            <span class="text-amber-400 font-mono-code text-xs font-bold">04. KUIS</span>
+            <p class="text-xs text-slate-200 mt-0.5 font-medium">10 soal evaluasi (KKTP 75)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE FUEL FLOW SIMULATOR -->
+      <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">SIMULATOR INTERAKTIF</span>
+            <h3 class="text-lg font-extrabold text-slate-900">Simulator Aliran Bahan Bakar (Fuel Flow)</h3>
+          </div>
+          <span id="sim-badge" class="inline-flex items-center self-start px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">
+            ● Kondisi Normal (Running)
+          </span>
+        </div>
+
+        <p class="text-xs sm:text-sm text-slate-600">
+          Pilih kondisi kerja sistem bahan bakar alat berat di bawah ini untuk mengamati perubahan jalur aliran, tekanan kerja, serta gejala pada engine:
+        </p>
+
+        <!-- Simulator Mode Buttons -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          <button onclick="setSimMode('normal')" id="btn-sim-normal" class="sim-btn px-3 py-2.5 rounded-xl text-xs font-bold border-2 border-slate-900 bg-slate-900 text-white transition text-left">
+            1. Normal Running
+            <span class="block text-[10px] font-normal text-slate-300 mt-0.5">Tekanan ideal</span>
+          </button>
+          <button onclick="setSimMode('clogged')" id="btn-sim-clogged" class="sim-btn px-3 py-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-slate-50 text-slate-700 hover:border-amber-400 transition text-left">
+            2. Filter Buntu
+            <span class="block text-[10px] font-normal text-slate-500 mt-0.5">Clogged fuel filter</span>
+          </button>
+          <button onclick="setSimMode('airlock')" id="btn-sim-airlock" class="sim-btn px-3 py-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-slate-50 text-slate-700 hover:border-amber-400 transition text-left">
+            3. Masuk Angin
+            <span class="block text-[10px] font-normal text-slate-500 mt-0.5">Air in fuel line</span>
+          </button>
+          <button onclick="setSimMode('leak')" id="btn-sim-leak" class="sim-btn px-3 py-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-slate-50 text-slate-700 hover:border-amber-400 transition text-left">
+            4. Tekanan Rail Drop
+            <span class="block text-[10px] font-normal text-slate-500 mt-0.5">Limiter / Injector leak</span>
+          </button>
+        </div>
+
+        <!-- SVG Schematic Diagram -->
+        <div class="bg-slate-950 rounded-xl p-3 sm:p-4 border border-slate-800 overflow-x-auto">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2 text-[11px] text-slate-300">
+            <span class="font-mono-code font-bold text-amber-400">SKEMA ALIRAN COMMON RAIL / MODERN DIESEL</span>
+            <div class="flex items-center gap-3">
+              <span class="flex items-center gap-1"><span class="w-3 h-1 bg-sky-400 inline-block rounded"></span> Tekanan Rendah</span>
+              <span class="flex items-center gap-1"><span class="w-3 h-1 bg-rose-500 inline-block rounded"></span> Tekanan Tinggi</span>
+              <span class="flex items-center gap-1"><span class="w-3 h-1 bg-amber-400 inline-block rounded"></span> Return</span>
+            </div>
+          </div>
+
+          <svg viewBox="0 0 680 230" class="w-full min-w-[540px] h-auto select-none">
+            <!-- Background Grid -->
+            <rect x="0" y="0" width="680" height="230" rx="10" fill="#090d16"/>
+
+            <!-- RETURN LINE (Top) -->
+            <path id="line-return" d="M 565 48 L 565 20 L 65 20 L 65 75" fill="none" stroke="#fbbf24" stroke-width="2.5" class="animate-flow-return"/>
+            <text x="315" y="14" fill="#fbbf24" font-size="10" font-family="monospace" text-anchor="middle">FUEL RETURN LINE (KE TANGKI)</text>
+
+            <!-- LOW PRESSURE LINES -->
+            <!-- Tank -> Water Separator -->
+            <path id="line-lp1" d="M 105 105 L 145 105" fill="none" stroke="#38bdf8" stroke-width="4" class="animate-flow-low"/>
+            <!-- Water Separator -> Transfer Pump -->
+            <path id="line-lp2" d="M 225 105 L 265 105" fill="none" stroke="#38bdf8" stroke-width="4" class="animate-flow-low"/>
+            <!-- Transfer Pump -> Main Fuel Filter -->
+            <path id="line-lp3" d="M 345 105 L 385 105" fill="none" stroke="#38bdf8" stroke-width="4" class="animate-flow-low"/>
+            <!-- Main Fuel Filter -> Supply Pump -->
+            <path id="line-lp4" d="M 465 105 L 505 105" fill="none" stroke="#38bdf8" stroke-width="4" class="animate-flow-low"/>
+
+            <!-- HIGH PRESSURE LINES -->
+            <!-- Supply Pump -> Common Rail / Manifold -->
+            <path id="line-hp1" d="M 550 135 L 550 175 L 470 175" fill="none" stroke="#f43f5e" stroke-width="5" class="animate-flow-high"/>
+            <!-- Common Rail -> Injector / Nozzle -->
+            <path id="line-hp2" d="M 350 175 L 285 175" fill="none" stroke="#f43f5e" stroke-width="5" class="animate-flow-high"/>
+            <!-- Injector Return to top return line -->
+            <path id="line-inj-ret" d="M 225 148 L 225 20" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 4"/>
+
+            <!-- COMPONENT 1: FUEL TANK -->
+            <g transform="translate(25,75)">
+              <rect width="80" height="60" rx="8" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+              <rect x="6" y="24" width="68" height="30" rx="4" fill="#0284c7" opacity="0.45"/>
+              <text x="40" y="21" fill="#f8fafc" font-size="10" font-weight="bold" text-anchor="middle">FUEL TANK</text>
+              <text x="40" y="43" fill="#bae6fd" font-size="9" text-anchor="middle">Solar / B35</text>
+            </g>
+
+            <!-- COMPONENT 2: WATER SEPARATOR -->
+            <g transform="translate(145,75)">
+              <rect id="box-ws" width="80" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+              <text x="40" y="23" fill="#f8fafc" font-size="9.5" font-weight="bold" text-anchor="middle">WATER</text>
+              <text x="40" y="35" fill="#f8fafc" font-size="9.5" font-weight="bold" text-anchor="middle">SEPARATOR</text>
+              <text x="40" y="50" fill="#7dd3fc" font-size="8.5" text-anchor="middle">Sedimenter</text>
+            </g>
+
+            <!-- COMPONENT 3: TRANSFER / FEED PUMP -->
+            <g transform="translate(265,75)">
+              <rect id="box-tp" width="80" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+              <text x="40" y="23" fill="#f8fafc" font-size="9.5" font-weight="bold" text-anchor="middle">TRANSFER</text>
+              <text x="40" y="35" fill="#f8fafc" font-size="9.5" font-weight="bold" text-anchor="middle">PUMP</text>
+              <text x="40" y="50" fill="#7dd3fc" font-size="8.5" text-anchor="middle">0.3–0.8 MPa</text>
+            </g>
+
+            <!-- COMPONENT 4: MAIN FUEL FILTER -->
+            <g transform="translate(385,75)">
+              <rect id="box-ff" width="80" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+              <text x="40" y="23" fill="#f8fafc" font-size="9.5" font-weight="bold" text-anchor="middle">MAIN FUEL</text>
+              <text x="40" y="35" fill="#f8fafc" font-size="9.5" font-weight="bold" text-anchor="middle">FILTER</text>
+              <text x="40" y="50" fill="#7dd3fc" font-size="8.5" text-anchor="middle">2–5 Mikron</text>
+            </g>
+
+            <!-- COMPONENT 5: HIGH PRESSURE SUPPLY PUMP -->
+            <g transform="translate(505,48)">
+              <rect id="box-hp" width="120" height="87" rx="10" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+              <text x="60" y="26" fill="#f8fafc" font-size="10" font-weight="bold" text-anchor="middle">HIGH PRESSURE</text>
+              <text x="60" y="39" fill="#f8fafc" font-size="10" font-weight="bold" text-anchor="middle">SUPPLY PUMP</text>
+              <text x="60" y="55" fill="#fda4af" font-size="8.5" text-anchor="middle">SCV / PCV Control</text>
+              <text x="60" y="72" fill="#fbbf24" font-size="8.5" font-family="monospace" text-anchor="middle">30–200+ MPa</text>
+            </g>
+
+            <!-- COMPONENT 6: COMMON RAIL / HIGH PRESSURE MANIFOLD -->
+            <g transform="translate(350,150)">
+              <rect id="box-rail" width="120" height="50" rx="8" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+              <text x="60" y="22" fill="#f8fafc" font-size="10" font-weight="bold" text-anchor="middle">COMMON RAIL</text>
+              <text x="60" y="37" fill="#fda4af" font-size="8.5" text-anchor="middle">Rail Sensor & Limiter</text>
+            </g>
+
+            <!-- COMPONENT 7: ELECTRONIC INJECTOR -->
+            <g transform="translate(165,148)">
+              <rect id="box-inj" width="120" height="54" rx="8" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+              <text x="60" y="22" fill="#f8fafc" font-size="10" font-weight="bold" text-anchor="middle">INJECTOR (ECM)</text>
+              <text x="60" y="37" fill="#fda4af" font-size="8.5" text-anchor="middle">Atomisasi ke Silinder</text>
+            </g>
+
+            <!-- ENGINE CYLINDER ICON -->
+            <g transform="translate(45,152)">
+              <rect width="90" height="46" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/>
+              <text x="45" y="20" fill="#fbbf24" font-size="9.5" font-weight="bold" text-anchor="middle">RUANG BAKAR</text>
+              <text x="45" y="34" fill="#e2e8f0" font-size="8.5" text-anchor="middle">Kompresi Tinggi</text>
+            </g>
+            <path id="line-spray" d="M 165 175 L 138 175" fill="none" stroke="#fbbf24" stroke-width="3" stroke-dasharray="3 2"/>
+          </svg>
+        </div>
+
+        <!-- Dynamic Telemetry & Diagnosis Output -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <span class="text-[11px] font-bold text-slate-500 uppercase">Tekanan Rendah (Feed)</span>
+            <p id="tele-lp" class="font-mono-code text-base font-bold text-sky-700 mt-0.5">0.45 MPa (Normal)</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <span class="text-[11px] font-bold text-slate-500 uppercase">Tekanan Tinggi (Rail)</span>
+            <p id="tele-hp" class="font-mono-code text-base font-bold text-rose-600 mt-0.5">145 MPa (Stabil)</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <span class="text-[11px] font-bold text-slate-500 uppercase">Status Engine</span>
+            <p id="tele-eng" class="text-sm font-bold text-emerald-700 mt-0.5">Tenaga Penuh, Gas Bersih</p>
+          </div>
+        </div>
+
+        <div id="sim-explanation" class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs sm:text-sm text-slate-800 leading-relaxed">
+          <strong>Analisis Sistem:</strong> Bahan bakar dihisap dari tangki melewati <em>water separator</em> untuk memisahkan air dan endapan kasar, dipompa oleh <em>transfer pump</em> melalui <em>main fuel filter</em> (penyaringan halus 2–5 mikron), lalu dinaikkan tekanannya oleh <em>supply pump</em> menuju <em>common rail</em> sebelum diinjeksikan secara presisi oleh <em>injector</em> yang dikontrol ECM.
+        </div>
+      </div>
+
+      <!-- Quick Jump Buttons -->
+      <div class="grid grid-cols-2 gap-3">
+        <button onclick="switchTab('materi')" class="bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-4 rounded-xl shadow transition flex items-center justify-center gap-2">
+          <span>Buka 5 Modul Materi</span>
+          <span>→</span>
+        </button>
+        <button onclick="switchTab('lkpd')" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm py-3 px-4 rounded-xl shadow transition flex items-center justify-center gap-2">
+          <span>Kerjakan LKPD Kasus</span>
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: MATERI (5 MODUL) ==================== -->
+    <section id="tab-materi" class="tab-section hidden space-y-4">
+      <!-- Horizontal Pill Navigation for Modules -->
+      <div class="bg-white p-2 rounded-2xl shadow-sm border border-slate-200 flex gap-2 overflow-x-auto no-scrollbar">
+        <button onclick="selectModule(1)" id="mod-btn-1" class="mod-pill shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white transition">
+          1. Komponen & Sirkuit
+        </button>
+        <button onclick="selectModule(2)" id="mod-btn-2" class="mod-pill shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          2. Common Rail (CRI)
+        </button>
+        <button onclick="selectModule(3)" id="mod-btn-3" class="mod-pill shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          3. EUI & HEUI System
+        </button>
+        <button onclick="selectModule(4)" id="mod-btn-4" class="mod-pill shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          4. Filtrasi & Bleeding
+        </button>
+        <button onclick="selectModule(5)" id="mod-btn-5" class="mod-pill shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          5. Diagnosis Gangguan
+        </button>
+      </div>
+
+      <!-- Module Content Container -->
+      <div id="module-content" class="space-y-4"></div>
+    </section>
+
+    <!-- ==================== TAB 3: LKPD DIGITAL ==================== -->
+    <section id="tab-lkpd" class="tab-section hidden space-y-4">
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">LEMBAR KERJA PESERTA DIDIK (LKPD) DIGITAL</span>
+          <h2 class="text-xl font-extrabold text-slate-900 mt-0.5">Analisis Studi Kasus Diagnosis Fuel System Alat Berat</h2>
+          <span class="inline-block mt-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold">
+            3 Kasus Praktik Lapangan TAB
+          </span>
+        </div>
+
+        <!-- Identitas Murid -->
+        <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
+          <h3 class="text-sm font-extrabold text-slate-800">Identitas Peserta Didik</h3>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Nama Lengkap Peserta Didik *</label>
+            <input type="text" id="lkpd-nama" placeholder="Contoh: Ardiansyah Pratama" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-500">
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Kelas / Konsentrasi *</label>
+              <select id="lkpd-kelas" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-500">
+                <option value="XI TAB 1">XI TAB 1 (Teknik Alat Berat)</option>
+                <option value="XI TAB 2">XI TAB 2 (Teknik Alat Berat)</option>
+                <option value="XII TAB 1">XII TAB 1 (Teknik Alat Berat)</option>
+                <option value="XII TAB 2">XII TAB 2 (Teknik Alat Berat)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Kelompok / Unit Praktik</label>
+              <input type="text" id="lkpd-kelompok" placeholder="Contoh: Kelompok 1 / Excavator PC200" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-500">
+            </div>
+          </div>
+        </div>
+
+        <!-- Kasus 1 -->
+        <div class="bg-white rounded-xl p-4 border border-slate-200 space-y-3">
+          <div class="flex items-start gap-3">
+            <span class="w-8 h-8 rounded-lg bg-amber-500 text-slate-950 font-extrabold text-sm flex items-center justify-center shrink-0">01</span>
+            <div>
+              <h4 class="font-extrabold text-slate-900 text-sm sm:text-base">Kasus 1: Engine Excavator Tenaga Drop (Low Power) Saat Beban Menggali</h4>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                <strong>Skenario Lapangan:</strong> Unit <em>Hydraulic Excavator</em> 20 ton dengan sistem <em>Common Rail</em> hidup normal saat <em>low idle</em>. Namun ketika <em>boom</em> dan <em>arm</em> dibebani menggali tanah keras, putaran engine turun drastis, tenaga hilang (<em>low power</em>), dan muncul kode gangguan tekanan <em>fuel rail</em> rendah.
+              </p>
+            </div>
+          </div>
+          <div class="space-y-2 pt-1">
+            <label class="block text-xs font-bold text-slate-700">1. Identifikasi kemungkinan penyebab gangguan pada sirkuit tekanan rendah maupun tekanan tinggi:</label>
+            <textarea id="k1-penyebab" rows="2" placeholder="Tuliskan analisis kemungkinan komponen yang bermasalah..." class="w-full p-3 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+            <label class="block text-xs font-bold text-slate-700">2. Langkah pemeriksaan & tindakan perbaikan sesuai SOP:</label>
+            <textarea id="k1-solusi" rows="2" placeholder="Tuliskan urutan pemeriksaan dari yang paling sederhana..." class="w-full p-3 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+          </div>
+        </div>
+
+        <!-- Kasus 2 -->
+        <div class="bg-white rounded-xl p-4 border border-slate-200 space-y-3">
+          <div class="flex items-start gap-3">
+            <span class="w-8 h-8 rounded-lg bg-amber-500 text-slate-950 font-extrabold text-sm flex items-center justify-center shrink-0">02</span>
+            <div>
+              <h4 class="font-extrabold text-slate-900 text-sm sm:text-base">Kasus 2: Engine Sulit Dihidupkan (Hard Starting) Setelah Penggantian Fuel Filter</h4>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                <strong>Skenario Lapangan:</strong> Setelah dilakukan servis berkala (<em>periodic maintenance</em>) penggantian <em>water separator</em> dan <em>main fuel filter</em> pada unit Bulldozer, motor starter berputar normal saat di-<em>start</em> tetapi engine tidak mau menyala (<em>cranking no start</em>).
+              </p>
+            </div>
+          </div>
+          <div class="space-y-2 pt-1">
+            <label class="block text-xs font-bold text-slate-700">1. Jelaskan fenomena yang terjadi pada saluran bahan bakar:</label>
+            <textarea id="k2-penyebab" rows="2" placeholder="Jelaskan mengapa bahan bakar tidak terinjeksi ke ruang bakar..." class="w-full p-3 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+            <label class="block text-xs font-bold text-slate-700">2. Prosedur pemulihan (air bleeding) agar engine kembali hidup normal:</label>
+            <textarea id="k2-solusi" rows="2" placeholder="Tuliskan langkah priming dan air bleeding..." class="w-full p-3 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+          </div>
+        </div>
+
+        <!-- Kasus 3 -->
+        <div class="bg-white rounded-xl p-4 border border-slate-200 space-y-3">
+          <div class="flex items-start gap-3">
+            <span class="w-8 h-8 rounded-lg bg-amber-500 text-slate-950 font-extrabold text-sm flex items-center justify-center shrink-0">03</span>
+            <div>
+              <h4 class="font-extrabold text-slate-900 text-sm sm:text-base">Kasus 3: Asap Hitam Pekat & Putaran Engine Pincang (Hunting / Misfire)</h4>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                <strong>Skenario Lapangan:</strong> Unit <em>Wheel Loader</em> mengeluarkan asap hitam pekat dari <em>exhaust pipe</em> disertai suara ketukan kasar (<em>diesel knock</em>) dan getaran tidak rata saat akselerasi.
+              </p>
+            </div>
+          </div>
+          <div class="space-y-2 pt-1">
+            <label class="block text-xs font-bold text-slate-700">1. Analisis kerusakan pada komponen pengabut (injector / nozzle):</label>
+            <textarea id="k3-penyebab" rows="2" placeholder="Jelaskan kondisi pengabutan bahan bakar yang menyebabkan asap hitam..." class="w-full p-3 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+            <label class="block text-xs font-bold text-slate-700">2. Metode pengujian untuk menentukan silinder/injector yang bermasalah:</label>
+            <textarea id="k3-solusi" rows="2" placeholder="Tuliskan cara pengetesan (misal: cylinder cut-out test / injector tester)..." class="w-full p-3 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+          </div>
+        </div>
+
+        <!-- Action Buttons LKPD -->
+        <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+          <button onclick="prosesLKPD()" class="flex-1 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-4 rounded-xl shadow transition">
+            Simpan & Tampilkan Ringkasan Jawaban + Kunci Pembahasan
+          </button>
+          <button onclick="resetLKPD()" class="px-4 py-3 rounded-xl border border-slate-300 text-slate-700 font-bold text-sm hover:bg-slate-100 transition">
+            Reset
+          </button>
+        </div>
+
+        <!-- Output Summary LKPD -->
+        <div id="lkpd-output" class="hidden bg-emerald-50 border border-emerald-200 rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 class="font-extrabold text-emerald-900 text-sm">Rekap Jawaban LKPD & Kunci Pembahasan Guru</h4>
+            <button onclick="copyLKPD()" class="px-3 py-1.5 rounded-lg bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800">
+              Salin Rekap
+            </button>
+          </div>
+          <div id="lkpd-summary-text" class="text-xs sm:text-sm text-slate-800 space-y-2 leading-relaxed"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: KUIS EVALUASI ==================== -->
+    <section id="tab-kuis" class="tab-section hidden space-y-4">
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-purple-700">ASESMEN FORMATIF MANDIRI</span>
+          <h2 class="text-xl font-extrabold text-slate-900 mt-0.5">Kuis Fuel System Engine Alat Berat</h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">
+            Uji pemahaman Anda melalui 10 soal pilihan ganda berbasis konsep sistem injeksi modern dan analisis diagnosis lapangan. Nilai ketuntasan minimal (KKTP) adalah <strong>75</strong>.
+          </p>
+        </div>
+
+        <!-- Quiz Start Form -->
+        <div id="quiz-intro" class="space-y-4">
+          <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Nama Peserta Didik *</label>
+              <input type="text" id="quiz-nama" placeholder="Masukkan nama lengkap" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-slate-900">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Kelas *</label>
+              <select id="quiz-kelas" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-slate-900">
+                <option value="XI TAB 1">XI TAB 1</option>
+                <option value="XI TAB 2">XI TAB 2</option>
+                <option value="XII TAB 1">XII TAB 1</option>
+                <option value="XII TAB 2">XII TAB 2</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 bg-purple-50/70 border border-purple-100 rounded-xl p-3.5 text-xs">
+            <div>
+              <span class="text-slate-500 block">Jumlah Soal:</span>
+              <strong class="text-slate-900 text-sm">10 Pilihan Ganda</strong>
+            </div>
+            <div>
+              <span class="text-slate-500 block">Umpan Balik:</span>
+              <strong class="text-slate-900 text-sm">Skor & Pembahasan Lengkap</strong>
+            </div>
+          </div>
+
+          <button onclick="startQuiz()" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow transition">
+            Mulai Mengerjakan Kuis →
+          </button>
+        </div>
+
+        <!-- Quiz Questions Area -->
+        <div id="quiz-body" class="hidden space-y-5">
+          <div class="flex items-center justify-between bg-slate-100 px-3.5 py-2 rounded-xl text-xs font-bold text-slate-700">
+            <span id="quiz-user-label">Peserta: -</span>
+            <span>KKTP: 75</span>
+          </div>
+          <div id="quiz-questions-list" class="space-y-4"></div>
+          <button onclick="submitQuiz()" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm py-3.5 px-4 rounded-xl shadow transition">
+            Selesai & Lihat Skor Pembahasan
+          </button>
+        </div>
+
+        <!-- Quiz Result Area -->
+        <div id="quiz-result" class="hidden space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: INFO & RUJUKAN ==================== -->
+    <section id="tab-info" class="tab-section hidden space-y-4">
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">IDENTITAS KARYA & PENGEMBANG</span>
+        <h2 class="text-xl font-extrabold text-slate-900">Web Belajar Fuel System Engine Alat Berat</h2>
+
+        <div class="divide-y divide-slate-100 text-sm">
+          <div class="py-3 grid grid-cols-3 gap-2">
+            <span class="text-slate-500 font-medium">Nama Pengembang</span>
+            <span class="col-span-2 font-bold text-slate-900">Rahim Untung Besol, S.Pd.</span>
+          </div>
+          <div class="py-3 grid grid-cols-3 gap-2">
+            <span class="text-slate-500 font-medium">Satuan Pendidikan</span>
+            <span class="col-span-2 font-bold text-slate-900">SMK Negeri 2 Toraja Utara</span>
+          </div>
+          <div class="py-3 grid grid-cols-3 gap-2">
+            <span class="text-slate-500 font-medium">Mata Pelajaran / Fase</span>
+            <span class="col-span-2 font-bold text-slate-900">Engine dan Unit Alat Berat (Fuel System) / Fase F</span>
+          </div>
+          <div class="py-3 grid grid-cols-3 gap-2">
+            <span class="text-slate-500 font-medium">Kategori Karya</span>
+            <span class="col-span-2 font-bold text-slate-900">Aplikasi Website Pembelajaran Interaktif</span>
+          </div>
+          <div class="py-3 grid grid-cols-3 gap-2">
+            <span class="text-slate-500 font-medium">Cakupan Teknis</span>
+            <span class="col-span-2 font-bold text-slate-900">Sistem Injeksi Modern Alat Berat (CRI, EUI, HEUI)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-sky-700">DAFTAR RUJUKAN MATERI</span>
+        <ul class="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <li><strong>Buku Teks Dasar-Dasar & Konsentrasi Keahlian Teknik Alat Berat Fase F</strong>, Direktorat SMK, Kemendikbudristek.</li>
+          <li><strong>Shop Manual & Training Aid Diesel Fuel Injection System (CRI, EUI, HEUI)</strong> — Referensi Teknis Engine Alat Berat (Komatsu, Caterpillar, Cummins).</li>
+          <li><strong>Panduan Keselamatan Kerja (K3) High-Pressure Diesel Fuel System</strong> — Prosedur <em>Depressurizing</em> dan <em>Air Bleeding</em> Bengkel Alat Berat.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BOTTOM MOBILE NAVIGATION BAR -->
+  <nav class="fixed bottom-0 inset-x-0 z-50 bg-slate-900 border-t border-slate-800 text-slate-400">
+    <div class="max-w-3xl mx-auto grid grid-cols-5 h-16">
+      <button onclick="switchTab('beranda')" id="nav-beranda" class="nav-btn flex flex-col items-center justify-center gap-1 text-amber-400 bg-slate-800/80 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        <span class="text-[11px] font-bold">Beranda</span>
+      </button>
+      <button onclick="switchTab('materi')" id="nav-materi" class="nav-btn flex flex-col items-center justify-center gap-1 hover:text-white transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+        <span class="text-[11px] font-bold">Materi</span>
+      </button>
+      <button onclick="switchTab('lkpd')" id="nav-lkpd" class="nav-btn flex flex-col items-center justify-center gap-1 hover:text-white transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+        <span class="text-[11px] font-bold">LKPD</span>
+      </button>
+      <button onclick="switchTab('kuis')" id="nav-kuis" class="nav-btn flex flex-col items-center justify-center gap-1 hover:text-white transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <span class="text-[11px] font-bold">Kuis</span>
+      </button>
+      <button onclick="switchTab('info')" id="nav-info" class="nav-btn flex flex-col items-center justify-center gap-1 hover:text-white transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <span class="text-[11px] font-bold">Info</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // 1. TAB NAVIGATION
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-section').forEach(sec => sec.classList.add('hidden'));
+      document.getElementById('tab-' + tabName).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('text-amber-400', 'bg-slate-800/80');
+        btn.classList.add('text-slate-400');
+      });
+      const activeNav = document.getElementById('nav-' + tabName);
+      activeNav.classList.remove('text-slate-400');
+      activeNav.classList.add('text-amber-400', 'bg-slate-800/80');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 2. SIMULATOR LOGIC
+    const simStates = {
+      normal: {
+        badge: '● Kondisi Normal (Running)',
+        badgeClass: 'bg-emerald-100 text-emerald-800',
+        lp: '0.45 MPa (Normal)',
+        lpClass: 'text-sky-700',
+        hp: '145 MPa (Stabil)',
+        hpClass: 'text-rose-600',
+        eng: 'Tenaga Penuh, Gas Bersih',
+        engClass: 'text-emerald-700',
+        lpColor: '#38bdf8',
+        hpColor: '#f43f5e',
+        ffStroke: '#38bdf8',
+        railStroke: '#f43f5e',
+        explanation: '<strong>Analisis Sistem Normal:</strong> Bahan bakar dihisap dari tangki melewati <em>water separator</em> untuk memisahkan air dan endapan kasar, dipompa oleh <em>transfer pump</em> melalui <em>main fuel filter</em> (penyaringan halus 2–5 mikron), lalu dinaikkan tekanannya oleh <em>supply pump</em> menuju <em>common rail</em> sebelum diinjeksikan secara presisi oleh <em>injector</em> yang dikontrol ECM.'
+      },
+      clogged: {
+        badge: '▲ Gangguan: Main Fuel Filter Buntu',
+        badgeClass: 'bg-amber-100 text-amber-900',
+        lp: '0.12 MPa (Drop / Vakum)',
+        lpClass: 'text-amber-700',
+        hp: '48 MPa (Tidak Tercapai)',
+        hpClass: 'text-amber-700',
+        eng: 'Low Power Saat Beban Berat',
+        engClass: 'text-amber-700',
+        lpColor: '#f59e0b',
+        hpColor: '#fb7185',
+        ffStroke: '#f59e0b',
+        railStroke: '#f43f5e',
+        explanation: '<strong>Analisis Filter Buntu (Clogged Filter):</strong> Kotoran atau endapan parafin menyumbat elemen <em>main fuel filter</em>. Suplai ke <em>supply pump</em> terhambat sehingga tekanan <em>common rail</em> turun drastis saat engine dibebani (menggali/menanjak). <strong>Solusi:</strong> Ganti elemen <em>fuel filter</em> dan kuras <em>water separator</em>.'
+      },
+      airlock: {
+        badge: '✖ Gangguan: Masuk Angin (Air Lock)',
+        badgeClass: 'bg-rose-100 text-rose-800',
+        lp: '0.02 MPa (Gelembung Udara)',
+        lpClass: 'text-rose-700',
+        hp: '5 MPa (Gagal Bangun Tekanan)',
+        hpClass: 'text-rose-700',
+        eng: 'Cranking No Start / Mati Mendadak',
+        engClass: 'text-rose-700',
+        lpColor: '#94a3b8',
+        hpColor: '#64748b',
+        ffStroke: '#94a3b8',
+        railStroke: '#64748b',
+        explanation: '<strong>Analisis Masuk Angin (Air in Fuel Line):</strong> Udara terjebak di saluran hisap atau rumah filter (sering terjadi setelah kehabisan solar atau ganti filter tanpa <em>bleeding</em>). Karena udara bersifat kompresibel, <em>supply pump</em> gagal membangun tekanan injeksi. <strong>Solusi:</strong> Lakukan pemompaan dengan <em>priming pump</em> dan buka <em>air bleeder plug</em> hingga keluar solar murni tanpa gelembung.'
+      },
+      leak: {
+        badge: '▲ Gangguan: Kebocoran Sirkuit Tekanan Tinggi',
+        badgeClass: 'bg-rose-100 text-rose-800',
+        lp: '0.45 MPa (Normal)',
+        lpClass: 'text-sky-700',
+        hp: '62 MPa (Bocoran Return Besar)',
+        hpClass: 'text-rose-700',
+        eng: 'Susah Start Panas & DTC Rail Press',
+        engClass: 'text-rose-700',
+        lpColor: '#38bdf8',
+        hpColor: '#f59e0b',
+        ffStroke: '#38bdf8',
+        railStroke: '#f59e0b',
+        explanation: '<strong>Analisis Tekanan Rail Drop (Internal Leak):</strong> Sirkuit tekanan rendah normal, tetapi <em>pressure limiter valve</em> pada <em>common rail</em> terbuka prematur atau <em>control valve</em> pada <em>injector</em> aus sehingga solar bocor berlebihan ke jalur <em>return</em>. <strong>Solusi:</strong> Lakukan <em>injector return flow test</em> (ukur volume balik masing-masing injektor) dan cek <em>pressure limiter</em>.'
+      }
+    };
+
+    function setSimMode(mode) {
+      const data = simStates[mode];
+      document.querySelectorAll('.sim-btn').forEach(b => {
+        b.classList.remove('border-slate-900', 'bg-slate-900', 'text-white');
+        b.classList.add('border-slate-200', 'bg-slate-50', 'text-slate-700');
+      });
+      const activeBtn = document.getElementById('btn-sim-' + mode);
+      activeBtn.classList.remove('border-slate-200', 'bg-slate-50', 'text-slate-700');
+      activeBtn.classList.add('border-slate-900', 'bg-slate-900', 'text-white');
+
+      const badge = document.getElementById('sim-badge');
+      badge.textContent = data.badge;
+      badge.className = 'inline-flex items-center self-start px-3 py-1 rounded-full text-xs font-bold ' + data.badgeClass;
+
+      const teleLp = document.getElementById('tele-lp');
+      teleLp.textContent = data.lp;
+      teleLp.className = 'font-mono-code text-base font-bold mt-0.5 ' + data.lpClass;
+
+      const teleHp = document.getElementById('tele-hp');
+      teleHp.textContent = data.hp;
+      teleHp.className = 'font-mono-code text-base font-bold mt-0.5 ' + data.hpClass;
+
+      const teleEng = document.getElementById('tele-eng');
+      teleEng.textContent = data.eng;
+      teleEng.className = 'text-sm font-bold mt-0.5 ' + data.engClass;
+
+      document.getElementById('sim-explanation').innerHTML = data.explanation;
+
+      // Update SVG strokes
+      ['line-lp1', 'line-lp2', 'line-lp3', 'line-lp4'].forEach(id => {
+        document.getElementById(id).setAttribute('stroke', data.lpColor);
+      });
+      ['line-hp1', 'line-hp2'].forEach(id => {
+        document.getElementById(id).setAttribute('stroke', data.hpColor);
+      });
+      document.getElementById('box-ff').setAttribute('stroke', data.ffStroke);
+      document.getElementById('box-rail').setAttribute('stroke', data.railStroke);
+    }
+
+    // 3. MODULES DATA & RENDERER
+    const modulesData = {
+      1: {
+        badge: 'MODUL 01 • ARSITEKTUR DASAR',
+        title: 'Komponen Utama & Pembagian Sirkuit Tekanan',
+        lead: 'Sistem bahan bakar diesel modern pada alat berat dibagi menjadi dua sirkuit tekanan utama serta satu jalur pengembalian (return line) untuk menjaga stabilitas suplai dan pendinginan komponen.',
+        sections: [
+          {
+            heading: 'A. Sirkuit Tekanan Rendah (Low-Pressure Circuit: 0.3 – 0.8 MPa)',
+            items: [
+              '<strong>Fuel Tank & Strainer:</strong> Menampung bahan bakar solar/biodiesel dan menyaring kotoran berukuran besar pada pipa hisap.',
+              '<strong>Water Separator (Sedimenter):</strong> Memisahkan kandungan air dan sedimen berat berdasarkan perbedaan berat jenis sebelum masuk ke pompa.',
+              '<strong>Priming Pump & Transfer/Feed Pump:</strong> <em>Priming pump</em> digunakan secara manual/elektrik saat membuang udara (<em>bleeding</em>), sedangkan <em>transfer pump</em> mengalirkan bahan bakar secara kontinu ke filter utama.',
+              '<strong>Main Fuel Filter (2–5 Mikron):</strong> Menyaring partikel mikroskopis agar tidak menggores komponen presisi tinggi pada pompa injeksi dan injektor.'
+            ]
+          },
+          {
+            heading: 'B. Sirkuit Tekanan Tinggi (High-Pressure Circuit: 30 – 220+ MPa)',
+            items: [
+              '<strong>High-Pressure Supply Pump / Actuator:</strong> Menaikkan tekanan bahan bakar hingga ratusan MegaPascal (setara > 2.000 bar) sesuai perintah ECM.',
+              '<strong>High-Pressure Manifold / Common Rail:</strong> Menyimpan bahan bakar bertekanan tinggi secara merata untuk seluruh silinder sekaligus meredam fluktuasi tekanan.',
+              '<strong>Electronic Injector & Nozzle:</strong> Mengabutkan (atomisasi) bahan bakar ke dalam ruang bakar pada waktu (<em>timing</em>) dan durasi yang sangat presisi.'
+            ]
+          }
+        ]
+      },
+      2: {
+        badge: 'MODUL 02 • COMMON RAIL INJECTION (CRI)',
+        title: 'Sistem Injeksi Common Rail (CRI) pada Alat Berat',
+        lead: 'Banyak digunakan pada excavator, dump truck, dan wheel loader modern (seperti Komatsu SAA6D107E/114E, Cummins QSB/QSL) karena mampu mengatur tekanan injeksi secara independen dari putaran engine.',
+        sections: [
+          {
+            heading: 'A. Komponen Kunci Kendali Elektronik CRI',
+            items: [
+              '<strong>Suction Control Valve (SCV) / PCV:</strong> Katup proporsional pada <em>supply pump</em> yang mengatur volume solar yang masuk ke ruang kompresi pompa sesuai target tekanan ECM.',
+              '<strong>Fuel Rail Pressure Sensor:</strong> Mengirimkan sinyal tegangan (0.5V–4.5V) ke ECM sebagai umpan balik tekanan aktual di dalam pipa <em>common rail</em>.',
+              '<strong>Pressure Limiter Valve:</strong> Katup pengaman mekanis di ujung <em>common rail</em> yang membuka jalur <em>return</em> jika tekanan melampaui batas aman.',
+              '<strong>Solenoid / Piezo Injector:</strong> Membuka jarum <em>nozzle</em> berdasarkan pulsa arus tinggi dari <em>Injector Driver Unit</em> (IDU/ECM) sehingga memungkinkan <em>pilot injection</em>, <em>main injection</em>, dan <em>post injection</em>.'
+            ]
+          },
+          {
+            heading: 'B. Keunggulan CRI pada Operasi Alat Berat',
+            items: [
+              '<strong>Pilot Injection:</strong> Menyemprotkan sedikit solar sebelum injeksi utama untuk meredam <em>diesel knock</em> dan mengurangi emisi NOx.',
+              '<strong>Torsi Tinggi pada RPM Rendah:</strong> Tekanan injeksi tetap dapat dibuat tinggi meskipun putaran engine sedang rendah saat beban awal menggali.'
+            ]
+          }
+        ]
+      },
+      3: {
+        badge: 'MODUL 03 • UNIT INJECTOR SYSTEM',
+        title: 'Sistem EUI (Electronic Unit Injector) & HEUI',
+        lead: 'Selain Common Rail, alat berat kelas menengah hingga besar (seperti Caterpillar seri C7, C9, C13, C15, dan 3500) banyak mengandalkan teknologi Unit Injector tanpa pipa tekanan tinggi eksternal.',
+        sections: [
+          {
+            heading: 'A. Electronic Unit Injector (EUI / MEUI)',
+            items: [
+              '<strong>Prinsip Kerja:</strong> Pompa tekanan tinggi dan <em>nozzle</em> digabung menjadi satu unit pada setiap silinder di kepala silinder (<em>cylinder head</em>).',
+              '<strong>Penggerak Mekanis:</strong> Plunger di dalam unit injektor ditekan oleh <em>rocker arm</em> yang digerakkan langsung oleh tonjolan <em>camshaft</em>.',
+              '<strong>Kontrol Elektronik:</strong> ECM mengendalikan katup solenoid <em>spill valve</em>; saat katup menutup, bahan bakar terkompresi dan terinjeksi; saat katup membuka, tekanan turun dan injeksi berhenti.'
+            ]
+          },
+          {
+            heading: 'B. Hydraulically Actuated Electronic Unit Injector (HEUI)',
+            items: [
+              '<strong>Prinsip Kerja:</strong> Tidak digerakkan oleh <em>camshaft</em>, melainkan menggunakan tekanan oli pelumas engine yang dinaikkan oleh <em>High-Pressure Oil Pump</em> (HPOP) hingga 5–28 MPa.',
+              '<strong>Intensifier Piston:</strong> Di dalam injektor HEUI terdapat piston penguat (rasio luas penampang sekitar 7:1) yang melipatgandakan tekanan oli menjadi tekanan injeksi solar hingga > 150 MPa.'
+            ]
+          }
+        ]
+      },
+      4: {
+        badge: 'MODUL 04 • PERAWATAN & K3',
+        title: 'Filtrasi Mikron, Water Separator & Prosedur Air Bleeding',
+        lead: 'Celah kerja (clearance) komponen injeksi modern hanya sekitar 2–3 mikron. Sedikit saja air atau debu halus masuk dapat merusak plunger dan injector dalam hitungan jam.',
+        sections: [
+          {
+            heading: 'A. Prosedur Perawatan Berkala yang Wajib Dipatuhi',
+            items: [
+              '<strong>Drain Water Separator Harian:</strong> Buka katup pembuang di bagian bawah <em>water separator</em> setiap sebelum operasi (P2H) hingga air terbuang habis.',
+              '<strong>Jangan Mengisi Solar ke Filter Baru Sebelum Dipasang:</strong> Mengisi solar langsung ke lubang tengah (<em>clean side</em>) filter baru berisiko membawa kotoran tanpa tersaring langsung ke <em>supply pump</em>. Pasang filter dalam keadaan kering lalu gunakan <em>priming pump</em>.',
+              '<strong>Prosedur Air Bleeding:</strong> Kendurkan baut <em>air bleeder</em> pada kepala filter/pompa, pompa <em>priming pump</em> hingga aliran solar keluar tanpa gelembung udara, lalu kencangkan kembali.'
+            ]
+          },
+          {
+            heading: 'B. Keselamatan Kerja (K3) High-Pressure Fuel System',
+            items: [
+              '<strong>Bahaya Injeksi Kulit (Fluid Injection Injury):</strong> Jangan pernah memeriksa kebocoran pipa tekanan tinggi dengan tangan telanjang saat engine hidup. Semburan solar bertekanan > 100 MPa dapat menembus kulit dan menyebabkan kerusakan jaringan serius.',
+              '<strong>Tunggu Tekanan Turun (Depressurize):</strong> Setelah engine dimatikan, tunggu minimal 1–3 menit sebelum mengendurkan sambungan pipa tekanan tinggi agar tekanan sisa di <em>common rail</em> turun.'
+            ]
+          }
+        ]
+      },
+      5: {
+        badge: 'MODUL 05 • TROUBLESHOOTING LAPANGAN',
+        title: 'Panduan Diagnosis Gangguan Fuel System Alat Berat',
+        lead: 'Diagnosis sistematis dimulai dari pemeriksaan visual dan sirkuit tekanan rendah sebelum membongkar komponen tekanan tinggi atau elektronik.',
+        sections: [
+          {
+            heading: 'A. Tabel Gejala, Penyebab Utama & Pemeriksaan',
+            items: [
+              '<strong>Engine Cranking Tapi Tidak Hidup:</strong> Periksa ketersediaan solar di tangki, udara di saluran (<em>air lock</em>), sekring/relai ECM, atau sensor <em>Crankshaft/Camshaft Position</em> (NE/G sensor).',
+              '<strong>Tenaga Drop (Low Power) Saat Beban Berat:</strong> Periksa hambatan hisap/buntu pada <em>water separator</em> dan <em>main fuel filter</em>, selang hisap kempis, atau kebocoran <em>pressure limiter</em>.',
+              '<strong>Asap Hitam Pekat & Tenaga Boros:</strong> Periksa saringan udara (<em>air cleaner</em>) buntu, <em>nozzle</em> injektor menetes (<em>dribbling</em>), atau tekanan <em>boost turbocharger</em> rendah.',
+              '<strong>Asap Putih Kebiruan Saat Operasi Normal:</strong> Indikasi kandungan air tercampur dalam bahan bakar atau pengabutan injektor tidak sempurna pada salah satu silinder.'
+            ]
+          },
+          {
+            heading: 'B. Pengujian Lanjutan dengan Diagnostic Tool',
+            items: [
+              '<strong>Cylinder Cut-Out Test:</strong> Mematikan kerja injektor satu per satu melalui <em>scanner</em> untuk mendeteksi silinder mana yang tidak memberikan kontribusi penurunan RPM (menandakan injektor silinder tersebut lemah/macet).',
+              '<strong>Actual vs. Target Rail Pressure:</strong> Membandingkan nilai pembacaan sensor tekanan <em>rail</em> terhadap nilai target ECM saat akselerasi dan beban penuh.'
+            ]
+          }
+        ]
+      }
+    };
+
+    function selectModule(num) {
+      document.querySelectorAll('.mod-pill').forEach(p => {
+        p.classList.remove('bg-slate-900', 'text-white');
+        p.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      const activePill = document.getElementById('mod-btn-' + num);
+      activePill.classList.remove('bg-slate-100', 'text-slate-700');
+      activePill.classList.add('bg-slate-900', 'text-white');
+
+      const mod = modulesData[num];
+      let html = `
+        <div class="bg-slate-900 text-white rounded-2xl p-5 shadow-md space-y-2">
+          <span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-500/20 border border-amber-400/30 text-amber-300 text-[11px] font-bold uppercase">
+            ${mod.badge}
+          </span>
+          <h2 class="text-xl font-extrabold leading-snug">${mod.title}</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${mod.lead}</p>
+        </div>
+      `;
+
+      mod.sections.forEach(sec => {
+        html += `
+          <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200 space-y-3">
+            <h3 class="text-sm sm:text-base font-extrabold text-amber-700">${sec.heading}</h3>
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
+              ${sec.items.map(item => `
+                <li class="flex items-start gap-2.5">
+                  <span class="w-2 h-2 rounded-full bg-amber-500 mt-1.5 shrink-0"></span>
+                  <span>${item}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+        `;
+      });
+
+      document.getElementById('module-content').innerHTML = html;
+    }
+
+    // Initialize Module 1 on load
+    selectModule(1);
+
+    // 4. LKPD LOGIC
+    function prosesLKPD() {
+      const nama = document.getElementById('lkpd-nama').value.trim();
+      const kelas = document.getElementById('lkpd-kelas').value;
+      const kelompok = document.getElementById('lkpd-kelompok').value.trim() || '-';
+
+      if (!nama) {
+        alert('Silakan isi Nama Lengkap Peserta Didik terlebih dahulu ya!');
+        document.getElementById('lkpd-nama').focus();
+        return;
+      }
+
+      const k1p = document.getElementById('k1-penyebab').value.trim() || '(Belum diisi)';
+      const k1s = document.getElementById('k1-solusi').value.trim() || '(Belum diisi)';
+      const k2p = document.getElementById('k2-penyebab').value.trim() || '(Belum diisi)';
+      const k2s = document.getElementById('k2-solusi').value.trim() || '(Belum diisi)';
+      const k3p = document.getElementById('k3-penyebab').value.trim() || '(Belum diisi)';
+      const k3s = document.getElementById('k3-solusi').value.trim() || '(Belum diisi)';
+
+      const summaryHtml = `
+        <div class="p-3 bg-white rounded-xl border border-emerald-200">
+          <p><strong>Nama:</strong> ${nama} | <strong>Kelas:</strong> ${kelas} | <strong>Kelompok:</strong> ${kelompok}</p>
+        </div>
+        <div class="p-3 bg-white rounded-xl border border-emerald-200 space-y-1">
+          <p class="font-bold text-slate-900">Kasus 1 (Low Power Saat Beban):</p>
+          <p><strong>Jawaban Anda:</strong> Penyebab: ${k1p} | Tindakan: ${k1s}</p>
+          <p class="text-emerald-800 bg-emerald-50 p-2 rounded-lg mt-1"><strong>Acuan Pembahasan:</strong> <em>Main fuel filter / water separator</em> tersumbat sehingga suplai tekanan rendah turun saat debit tinggi dibutuhkan, atau kebocoran pada <em>pressure limiter / injector return</em>. Pemeriksaan dimulai dari drain water separator, ukur tekanan feed, ganti filter, lalu cek aktual vs target rail pressure.</p>
+        </div>
+        <div class="p-3 bg-white rounded-xl border border-emerald-200 space-y-1">
+          <p class="font-bold text-slate-900">Kasus 2 (Cranking No Start Setelah Ganti Filter):</p>
+          <p><strong>Jawaban Anda:</strong> Penyebab: ${k2p} | Tindakan: ${k2s}</p>
+          <p class="text-emerald-800 bg-emerald-50 p-2 rounded-lg mt-1"><strong>Acuan Pembahasan:</strong> Terjadi masuk angin (<em>air lock</em>) di rumah filter dan saluran hisap. Udara terkompresi sehingga <em>supply pump</em> gagal membangun tekanan injeksi. Lakukan pemompaan <em>priming pump</em> dan buka baut <em>air bleeder</em> hingga solar keluar lancar tanpa gelembung udara.</p>
+        </div>
+        <div class="p-3 bg-white rounded-xl border border-emerald-200 space-y-1">
+          <p class="font-bold text-slate-900">Kasus 3 (Asap Hitam Pekat & Engine Pincang):</p>
+          <p><strong>Jawaban Anda:</strong> Penyebab: ${k3p} | Tindakan: ${k3s}</p>
+          <p class="text-emerald-800 bg-emerald-50 p-2 rounded-lg mt-1"><strong>Acuan Pembahasan:</strong> Pengabutan <em>nozzle</em> buruk (menetes/<em>dribbling</em> atau tekanan buka turun) sehingga pembakaran tidak sempurna dan memicu <em>diesel knock</em>. Lakukan <em>cylinder cut-out test</em> via diagnostic tool untuk menentukan silinder bermasalah lalu uji injektor.</p>
+        </div>
+      `;
+
+      document.getElementById('lkpd-summary-text').innerHTML = summaryHtml;
+      document.getElementById('lkpd-output').classList.remove('hidden');
+      document.getElementById('lkpd-output').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetLKPD() {
+      ['lkpd-nama', 'lkpd-kelompok', 'k1-penyebab', 'k1-solusi', 'k2-penyebab', 'k2-solusi', 'k3-penyebab', 'k3-solusi'].forEach(id => {
+        document.getElementById(id).value = '';
+      });
+      document.getElementById('lkpd-output').classList.add('hidden');
+    }
+
+    function copyLKPD() {
+      const text = document.getElementById('lkpd-summary-text').innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        alert('Rekap jawaban LKPD berhasil disalin!');
+      });
+    }
+
+    // 5. QUIZ DATA & LOGIC (10 SOAL)
+    const quizQuestions = [
+      {
+        q: '1. Fungsi utama Water Separator (sedimenter) pada sirkuit tekanan rendah fuel system alat berat adalah...',
+        options: [
+          'Menaikkan tekanan bahan bakar hingga 180 MPa sebelum masuk ke injektor',
+          'Memisahkan kandungan air dan endapan kasar dari solar sebelum mencapai transfer pump dan filter halus',
+          'Mendinginkan bahan bakar yang kembali dari ruang bakar',
+          'Mengatur durasi penyemprotan injektor berdasarkan putaran engine'
+        ],
+        ans: 1,
+        exp: 'Water separator memisahkan air dan kotoran berat berdasarkan perbedaan berat jenis agar tidak merusak komponen presisi pompa dan injektor.'
+      },
+      {
+        q: '2. Berapa kisaran ukuran penyaringan elemen Main Fuel Filter pada sistem injeksi diesel modern (Common Rail)?',
+        options: [
+          '50 – 80 mikron',
+          '25 – 40 mikron',
+          '2 – 5 mikron',
+          '100 – 150 mikron'
+        ],
+        ans: 2,
+        exp: 'Karena celah (clearance) plunger supply pump dan katup injektor sangat rapat (sekitar 2–3 mikron), main fuel filter dirancang menyaring hingga 2–5 mikron.'
+      },
+      {
+        q: '3. Komponen pada High-Pressure Supply Pump sistem Common Rail yang berfungsi mengatur volume bahan bakar masuk ke ruang pompa sesuai perintah ECM adalah...',
+        options: [
+          'Suction Control Valve (SCV)',
+          'Water Drain Cock',
+          'Glow Plug Relay',
+          'Air Breeder Screw'
+        ],
+        ans: 0,
+        exp: 'Suction Control Valve (SCV) dikontrol sinyal PWM dari ECM untuk mengatur debit bahan bakar yang dikompresi sehingga tekanan di dalam common rail sesuai target.'
+      },
+      {
+        q: '4. Keunggulan utama sistem Common Rail Injection (CRI) dibandingkan pompa injeksi mekanis konvensional pada alat berat adalah...',
+        options: [
+          'Tidak memerlukan filter bahan bakar sama sekali',
+          'Tekanan injeksi dapat diatur tinggi secara independen tanpa bergantung pada kecepatan putaran (RPM) engine',
+          'Menggunakan busi pijar untuk memantik pembakaran setiap langkah usaha',
+          'Tekanan injeksinya lebih rendah dari tekanan transfer pump'
+        ],
+        ans: 1,
+        exp: 'Pada CRI, pembentukan tekanan di common rail terpisah dari waktu penyemprotan sehingga tekanan tinggi tetap tersedia meski RPM engine sedang rendah.'
+      },
+      {
+        q: '5. Pada sistem HEUI (Hydraulically Actuated Electronic Unit Injector), energi untuk menekan plunger di dalam injektor berasal dari...',
+        options: [
+          'Tonjolan camshaft dan rocker arm mekanis',
+          'Tekanan udara dari sistem rem pneumatik',
+          'Tekanan oli pelumas engine yang dinaikkan oleh High-Pressure Oil Pump (HPOP)',
+          'Putaran motor listrik di dalam tangki solar'
+        ],
+        ans: 2,
+        exp: 'Sistem HEUI memanfaatkan tekanan oli bertekanan tinggi dari HPOP untuk mendorong intensifier piston di dalam setiap unit injektor.'
+      },
+      {
+        q: '6. Setelah mengganti elemen main fuel filter baru, engine alat berat di-start tetapi tidak mau menyala (cranking no start). Langkah pertama yang paling tepat dilakukan teknisi adalah...',
+        options: [
+          'Membongkar cylinder head untuk memeriksa ring piston',
+          'Melakukan pemompaan priming pump dan air bleeding untuk mengeluarkan udara yang terjebak',
+          'Mengganti seluruh injektor dengan unit baru',
+          'Menambah tekanan angin pada ban/track'
+        ],
+        ans: 1,
+        exp: 'Penggantian filter menyebabkan udara masuk ke saluran (air lock). Udara harus dikeluarkan melalui prosedur priming dan air bleeding.'
+      },
+      {
+        q: '7. Mengapa teknisi dilarang mengisi solar secara langsung ke lubang tengah (clean side) elemen fuel filter baru sebelum dipasang?',
+        options: [
+          'Karena dapat membuat karet seal filter mengembang',
+          'Karena solar yang dituang tidak melewati media penyaring sehingga kotoran langsung masuk ke supply pump dan injector',
+          'Karena filter baru sudah berisi oli pelumas khusus',
+          'Karena dapat menurunkan tegangan baterai saat start'
+        ],
+        ans: 1,
+        exp: 'Lubang tengah filter adalah sisi bersih (clean side) yang langsung terhubung ke pompa tekanan tinggi. Mengisinya langsung berisiko memasukkan partikel perusak injektor.'
+      },
+      {
+        q: '8. Fungsi penyemprotan awal dalam jumlah sangat kecil sebelum injeksi utama (Pilot Injection) pada engine diesel modern adalah...',
+        options: [
+          'Mendinginkan ruang bakar agar solar tidak terbakar',
+          'Mempersingkat ignition delay sehingga meredam suara ketukan (diesel knock) dan menurunkan emisi NOx',
+          'Membilas sisa gas buang keluar melalui katup hisap',
+          'Menguras air dari dalam tangki bahan bakar'
+        ],
+        ans: 1,
+        exp: 'Pilot injection memicu kenaikan suhu dan tekanan bertahap sebelum injeksi utama sehingga pembakaran lebih halus dan senyap.'
+      },
+      {
+        q: '9. Apa fungsi Pressure Limiter Valve yang terpasang pada ujung pipa Common Rail?',
+        options: [
+          'Menahan bahan bakar agar tidak kembali ke tangki saat engine panas',
+          'Membuka jalur pengembalian (return) secara mekanis apabila tekanan di dalam rail melampaui batas maksimal yang diizinkan',
+          'Mengukur suhu bahan bakar di dalam tangki',
+          'Menyaring air yang lolos dari sedimenter'
+        ],
+        ans: 1,
+        exp: 'Pressure limiter valve bertindak sebagai katup pengaman (relief valve) untuk mencegah ledakan atau kerusakan pipa akibat tekanan berlebih.'
+      },
+      {
+        q: '10. Tindakan Keselamatan Kerja (K3) yang wajib dilakukan sebelum mengendurkan pipa tekanan tinggi pada sistem Common Rail adalah...',
+        options: [
+          'Membiarkan engine hidup pada putaran tinggi agar sisa solar cepat habis',
+          'Mematikan engine dan menunggu minimal 1–3 menit agar tekanan sisa di dalam rail turun (depressurize)',
+          'Memeriksa kebocoran sambungan menggunakan ujung jari saat pompa bekerja',
+          'Melepas kabel massa baterai saat engine sedang beroperasi'
+        ],
+        ans: 1,
+        exp: 'Bahan bakar bertekanan > 100 MPa sangat berbahaya jika menyembur ke kulit. Engine harus dimatikan dan ditunggu hingga tekanan sisa turun.'
+      }
+    ];
+
+    function startQuiz() {
+      const nama = document.getElementById('quiz-nama').value.trim();
+      const kelas = document.getElementById('quiz-kelas').value;
+      if (!nama) {
+        alert('Silakan masukkan Nama Peserta Didik sebelum memulai kuis ya!');
+        document.getElementById('quiz-nama').focus();
+        return;
+      }
+      document.getElementById('quiz-user-label').textContent = `Peserta: ${nama} (${kelas})`;
+      document.getElementById('quiz-intro').classList.add('hidden');
+      document.getElementById('quiz-result').classList.add('hidden');
+      document.getElementById('quiz-body').classList.remove('hidden');
+
+      const container = document.getElementById('quiz-questions-list');
+      container.innerHTML = quizQuestions.map((item, idx) => `
+        <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/70 space-y-2.5">
+          <p class="font-bold text-slate-900 text-xs sm:text-sm leading-relaxed">${item.q}</p>
+          <div class="space-y-1.5">
+            ${item.options.map((opt, optIdx) => `
+              <label class="flex items-start gap-2.5 p-2.5 rounded-lg bg-white border border-slate-200 hover:border-amber-400 cursor-pointer text-xs sm:text-sm">
+                <input type="radio" name="q${idx}" value="${optIdx}" class="mt-0.5 accent-slate-900">
+                <span>${opt}</span>
+              </label>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function submitQuiz() {
+      let scoreCount = 0;
+      let unanswered = 0;
+      const reviews = [];
+
+      quizQuestions.forEach((item, idx) => {
+        const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+        if (!selected) {
+          unanswered++;
+        }
+        const userAns = selected ? parseInt(selected.value) : -1;
+        const isCorrect = userAns === item.ans;
+        if (isCorrect) scoreCount++;
+
+        reviews.push({
+          q: item.q,
+          userText: userAns >= 0 ? item.options[userAns] : '(Tidak dijawab)',
+          correctText: item.options[item.ans],
+          isCorrect,
+          exp: item.exp
+        });
+      });
+
+      if (unanswered > 0) {
+        const confirmSubmit = confirm(`Masih ada ${unanswered} soal yang belum dijawab. Tetap kumpulkan dan lihat skor?`);
+        if (!confirmSubmit) return;
+      }
+
+      const finalScore = scoreCount * 10;
+      const passed = finalScore >= 75;
+      const nama = document.getElementById('quiz-nama').value.trim();
+      const kelas = document.getElementById('quiz-kelas').value;
+
+      document.getElementById('quiz-body').classList.add('hidden');
+      const resDiv = document.getElementById('quiz-result');
+      resDiv.classList.remove('hidden');
+
+      resDiv.innerHTML = `
+        <div class="rounded-2xl p-5 border ${passed ? 'bg-emerald-50 border-emerald-200' : 'bg-amber-50 border-amber-200'} text-center space-y-2">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold ${passed ? 'bg-emerald-600 text-white' : 'bg-amber-500 text-slate-950'}">
+            ${passed ? 'TUNTAS (MENCAPAI KKTP 75)' : 'BELUM TUNTAS (KKTP 75)'}
+          </span>
+          <h3 class="text-3xl font-extrabold text-slate-900">${finalScore} <span class="text-base font-semibold text-slate-500">/ 100</span></h3>
+          <p class="text-xs sm:text-sm text-slate-700 font-medium">${nama} • ${kelas} (Benar ${scoreCount} dari 10 soal)</p>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="font-extrabold text-slate-900 text-sm">Pembahasan Lengkap Jawaban:</h4>
+          ${reviews.map(r => `
+            <div class="p-3.5 rounded-xl border ${r.isCorrect ? 'bg-emerald-50/50 border-emerald-200' : 'bg-rose-50/50 border-rose-200'} space-y-1 text-xs sm:text-sm">
+              <p class="font-bold text-slate-900">${r.q}</p>
+              <p class="${r.isCorrect ? 'text-emerald-700 font-semibold' : 'text-rose-700 font-semibold'}">
+                Jawaban Anda: ${r.userText} ${r.isCorrect ? '✓' : '✗'}
+              </p>
+              ${!r.isCorrect ? `<p class="text-emerald-800 font-semibold">Kunci Jawaban: ${r.correctText}</p>` : ''}
+              <p class="text-slate-600 text-xs pt-1"><strong>Pembahasan:</strong> ${r.exp}</p>
+            </div>
+          `).join('')}
+        </div>
+
+        <button onclick="retakeQuiz()" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-4 rounded-xl shadow transition">
+          Ulangi Kuis
+        </button>
+      `;
+      resDiv.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function retakeQuiz() {
+      document.getElementById('quiz-result').classList.add('hidden');
+      document.getElementById('quiz-intro').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
